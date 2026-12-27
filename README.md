@@ -8,6 +8,22 @@ DuoCommander zeigt zwei Ordner nebeneinander und macht Kopieren, Verschieben und
 
 Kein Konto, keine Werbung, keine Telemetrie.
 
+![Hauptfenster mit zwei Ordnern nebeneinander](bilder/haupt.png)
+
+## Bilder
+
+**Helles Design mit Bildvorschau**
+
+![Helles Design mit Vorschau eines Fotos](bilder/vorschau.png)
+
+**Zwei Ordner abgleichen**
+
+![Ordnerabgleich mit Liste der geplanten Aktionen](bilder/abgleich.png)
+
+**Mehrere Dateien umbenennen**
+
+![Mehrfach-Umbenennen mit Vorschau der neuen Namen](bilder/umbenennen.png)
+
 ## Funktionen
 
 **Dateien verwalten**
