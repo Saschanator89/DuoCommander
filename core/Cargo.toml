@@ -1,0 +1,57 @@
+[package]
+name = "duo-core"
+description = "Dateilogik von DuoCommander, ohne Oberfläche"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[features]
+# Version zum Weitergeben: zeigt keine Orte von iCloud.
+weitergabe = []
+
+[dependencies]
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+notify = { version = "9.0.1", default-features = false }
+regex = { version = "1.13.2", default-features = false, features = ["std", "unicode-case", "unicode-perl", "perf-dfa", "perf-literal", "perf-inline"] }
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+# Wird vom #[implement]-Makro direkt angesprochen
+windows-core = "0.101.0"
+zip = { version = "9.10.1", default-features = false, features = ["deflate-flate2", "deflate64"] }
+
+[dependencies.windows]
+version = "0.101.0"
+features = [
+    "Data_Pdf",
+    "Foundation",
+    "Foundation_Collections",
+    "Graphics_Imaging",
+    "Storage_Streams",
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_NetworkManagement_NetManagement",
+    "Win32_NetworkManagement_WNet",
+    "Win32_Security",
+    "Win32_Storage_CloudFilters",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_IO",
+    "Win32_System_Ioctl",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_System_Time",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_WindowsProgramming",
+    "Win32_UI_Controls",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_PropertiesSystem",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[dev-dependencies]
+tempfile = "3.27.0"
